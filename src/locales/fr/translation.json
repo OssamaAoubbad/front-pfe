@@ -1,0 +1,218 @@
+{
+  "loading": "Chargement...",
+  "login": "Se connecter",
+  "open": "Ouvrir",
+  "close": "Fermer",
+  "openUserMenu": "Ouvrir le menu utilisateur",
+  "session": {
+    "expired": "Session expirée",
+    "notLoggedIn": "Votre session a expiré ou vous n'êtes pas connecté."
+  },
+  "auth": {
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "logout": "Déconnexion"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "refresh": "Actualiser les données",
+    "thisWeek": "Cette semaine"
+  },
+  "stats": {
+    "publications": "Publications",
+    "courses": "Cours",
+    "committees": "Comités",
+    "citations": "Citations",
+    "trend": {
+      "up": "+{{count}} ce {{period}}",
+      "down": "-{{count}} ce {{period}}",
+      "percentage": "+{{percent}} ce {{period}}",
+      "unchanged": "Inchangé"
+    },
+    "period": {
+      "day": "jour",
+      "week": "semaine",
+      "month": "mois",
+      "quarter": "trimestre",
+      "semester": "semestre",
+      "year": "année"
+    }
+  },
+  "profile": {
+    "information": "Informations Personnelles",
+    "fullName": "Nom complet",
+    "email": "Email",
+    "department": "Département",
+    "phone": "Téléphone",
+    "office": "Bureau",
+    "role": "Rôle",
+    "biography": "Biographie",
+    "changePhoto": "Changer la photo",
+    "notProvided": "Non renseigné"
+  },
+  "publications": {
+    "recent": "Publications Récentes",
+    "search": "Rechercher une publication",
+    "type": {
+      "article": "Article",
+      "conference": "Conférence",
+      "book": "Livre",
+      "chapter": "Chapitre"
+    },
+    "citations": "citations",
+    "viewAll": "Voir toutes les publications",
+    "showing": "{{start}}-{{end}} sur {{total}}",
+    "none": "Aucune publication trouvée"
+  },
+  "courses": {
+    "taught": "Cours Enseignés",
+    "students": "étudiants",
+    "viewSyllabus": "Voir le syllabus",
+    "add": "Ajouter un cours",
+    "addDescription": "Créer et gérer un nouveau cours",
+    "manageAll": "Gérer tous mes cours",
+    "level": {
+      "default": "Non précisé",
+      "bachelor": "Licence",
+      "master": "Master",
+      "doctorate": "Doctorat"
+    },
+    "none": "Aucun cours enseigné"
+  },
+  "committee": {
+    "scientific": "Comité scientifique {{name}}",
+    "journal": "Journal of {{name}}",
+    "reviewer": "Reviewer",
+    "editor": "Éditeur associé"
+  },
+  "committees": {
+    "scientific": "Comités Scientifiques",
+    "viewAll": "Voir tous les comités"
+  },
+  "activities": {
+    "recent": "Activités Récentes",
+    "today": "Aujourd'hui",
+    "yesterday": "Hier",
+    "daysAgo": "Il y a {{count}} jours",
+    "lastWeek": "La semaine dernière",
+    "viewAll": "Voir toutes les activités",
+    "citationTitle": "Article cité {{count}} fois",
+    "citationDesc": "Votre article '{{title}}' a été cité {{count}} fois.",
+    "syllabusTitle": "Mise à jour du syllabus",
+    "syllabusDesc": "Vous avez mis à jour le syllabus du cours '{{course}}'.",
+    "committeeTitle": "Nouveau comité scientifique",
+    "committeeDesc": "Vous avez rejoint le comité du {{name}}.",
+    "submissionTitle": "Publication soumise",
+    "submissionDesc": "Vous avez soumis l'article '{{title}}' à la conférence {{conference}}."
+  },
+  "actions": {
+    "edit": "Modifier",
+    "add": "Ajouter",
+    "sync": "Synchroniser",
+    "export": "Exporter",
+    "newPublication": "Nouvelle publication",
+    "newCourse": "Nouveau cours",
+    "importData": "Importer des données"
+  },
+  "navigation": {
+    "dashboard": "Tableau de bord",
+    "publications": "Publications",
+    "newPublication":"Nouvelle Publication",
+    "courses": "Cours",
+    "newCourse":"Nouveau cours",
+    "cv": "CV",
+    "committees": "Comités",
+    "statistics": "Statistiques",
+    "import": "Importation",
+    "aiAssistant": "Assistant IA",
+    "website": "Site Web",
+    "admin": "Administration",
+    "settings": "Paramètres",
+    "logout": "Déconnexion",
+    "help": "Aide",
+    "citations": "Citations",
+    "bookmarks": "Favoris",
+    "users": "Utilisateurs",
+    "courseDetails": "Détails du cours",
+    "publicationDetails": "Détails de la publication"
+  },
+  "header": {
+    "title": "AcademicProfile",
+    "search": "Rechercher...",
+    "notifications": "Notifications",
+    "profile": "Profil",
+    "settings": "Paramètres",
+    "logout": "Déconnexion",
+    "viewAll": "Voir tout",
+    "new": "Nouveau"
+  },
+  "sidebar": {
+    "contentManagement": "Gestion de contenu",
+    "academicActivities": "Activités académiques",
+    "tools": "Outils",
+    "administration": "Administration",
+    "researcher": "Chercheur",
+    "storageUsed": "Stockage utilisé",
+    "showMore": "Afficher plus",
+    "showLess": "Afficher moins",
+    "premiumFeatures": "Fonctionnalités Premium",
+    "unlockPremium": "Débloquez des fonctionnalités avancées",
+    "upgradeNow": "Mettre à niveau maintenant",
+    "supportDevelopment": "Soutenez le développement"
+  },
+  "notification": {
+    "new": "Nouvelle notification",
+    "validated": "Votre publication a été validée",
+    "timeAgo": "Il y a {{time}}",
+    "empty": "Aucune notification"
+  },
+  "footer": {
+    "help": "Aide",
+    "privacy": "Confidentialité", 
+    "terms": "Conditions",
+    "copyright": "© {{year}} AcademicProfile. Tous droits réservés.",
+    "version": "Version"
+  },
+  "tutorial": {
+    "welcome": "Bienvenue sur AcademicProfile!",
+    "startMessage": "Découvrez comment créer et gérer votre profil académique en quelques étapes simples.",
+    "skip": "Ignorer",
+    "startTour": "Commencer la visite"
+  },
+  "home": {
+    "title": "Plateforme Web Intelligente pour Enseignants-Chercheurs",
+    "subtitle": "Créez et gérez facilement votre site web académique personnel avec l'aide de l'IA",
+    "features": {
+      "title": "Fonctionnalités Principales",
+      "subtitle": "Tout ce dont vous avez besoin pour présenter votre profil académique",
+      "cv": {
+        "title": "CV Académique",
+        "description": "Créez et partagez facilement votre CV académique avec mise en forme automatique"
+      },
+      "publications": {
+        "title": "Publications",
+        "description": "Importez automatiquement vos publications depuis HAL, ResearchGate ou ORCID"
+      },
+      "ai": {
+        "title": "Assistance IA",
+        "description": "Générez des résumés de publications et autres contenus avec l'aide de l'IA"
+      }
+    },
+    "cta": {
+      "title": "Prêt à commencer?",
+      "subtitle": "Créez votre site académique en quelques minutes",
+      "demo": "Voir une démo"
+    },
+    "examples": {
+      "title": "Exemples de profils",
+      "subtitle": "Découvrez comment d'autres enseignants-chercheurs utilisent notre plateforme",
+      "viewProfile": "Voir ce profil"
+    }
+  },
+  "language": {
+    "fr": "Français",
+    "en": "Anglais",
+    "ar": "Arabe",
+    "select": "Sélectionner une langue"
+  }
+}

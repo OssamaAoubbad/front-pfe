@@ -1,0 +1,38 @@
+{
+    "navigation": {
+      "dashboard": "لوحة التحكم",
+      "cv": "سيرتي الذاتية",
+      "publications": "المنشورات",
+      "courses": "الدورات",
+      "committees": "اللجان العلمية",
+      "statistics": "الإحصائيات",
+      "import": "استيراد البيانات",
+      "aiAssistant": "مساعد الذكاء الاصطناعي",
+      "admin": "الإدارة",
+      "settings": "الإعدادات",
+      "website": "Site Web"
+
+    },
+    "header": {
+      "title": "منصة الويب الأكاديمية",
+      "notifications": "الإشعارات",
+      "viewAll": "عرض كل الإشعارات",
+      "profile": "الملف الشخصي",
+      "settings": "الإعدادات",
+      "logout": "تسجيل الخروج"
+    },
+    "footer": {
+      "copyright": "© {year} جامعة القاضي عياض - EST صافي",
+      "about": "حول",
+      "help": "مساعدة",
+      "contact": "اتصل بنا"
+    },
+    "user": {
+      "role": "أستاذ-باحث"
+    },
+    "notification": {
+      "new": "تمت إضافة منشور جديد",
+      "validated": "تمت الموافقة على منشورك من قبل المسؤول.",
+      "timeAgo": "منذ {time}"
+    }
+  }

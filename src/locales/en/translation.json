@@ -1,0 +1,38 @@
+{
+    "navigation": {
+      "dashboard": "Dashboard",
+      "cv": "My CV",
+      "publications": "Publications",
+      "courses": "Courses",
+      "committees": "Scientific Committees",
+      "statistics": "Statistics",
+      "import": "Data Import",
+      "aiAssistant": "AI Assistant",
+      "admin": "Administration",
+      "settings": "Settings",
+        "website": "Site Web"
+      
+    },
+    "header": {
+      "title": "Academic Web Platform",
+      "notifications": "Notifications",
+      "viewAll": "View all notifications",
+      "profile": "Your Profile",
+      "settings": "Settings",
+      "logout": "Log out"
+    },
+    "footer": {
+      "copyright": "© {year} Cadi Ayyad University - EST Safi",
+      "about": "About",
+      "help": "Help",
+      "contact": "Contact"
+    },
+    "user": {
+      "role": "Teacher-Researcher"
+    },
+    "notification": {
+      "new": "New publication added",
+      "validated": "Your publication has been validated by the administrator.",
+      "timeAgo": "{time} ago"
+    }
+  }
